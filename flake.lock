@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797227151,
-        "narHash": "sha256-ngcVGdmNiR216ZvosPOuNyeOrzyBwdx9WIrsmA9M+b8=",
+        "lastModified": 1796307004,
+        "narHash": "sha256-sIqF3AGEo0BfrfsKxVQ5jdtEAwMInffjfJ5QCdL83lw=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "72a34294124e3cd4456561593ca31c92dfe2faa2",
+        "rev": "9166c1c574e359658c018c4a8a852ded7e553a18",
         "type": "github"
       },
       "original": {
@@ -16,9 +16,31 @@
         "type": "github"
       }
     },
-    "root": {
+    "portal-overlay": {
       "inputs": {
         "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1797454487,
+        "narHash": "sha256-HNvEMxl5+Ab5lYzUAS4wkXelJSXtvpvnPpyd0IBQn4Y=",
+        "owner": "Portal-Wholesale",
+        "repo": "nix-overlay",
+        "rev": "ff134968d8cbaf7382334e1cc8849e39274df884",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Portal-Wholesale",
+        "repo": "nix-overlay",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": [
+          "portal-overlay",
+          "nixpkgs"
+        ],
+        "portal-overlay": "portal-overlay"
       }
     }
   },
